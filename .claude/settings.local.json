@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew update:*)",
+      "Bash(git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core fetch --unshallow)",
+      "Bash(git -C /usr/local/Homebrew/Library/Taps/homebrew/homebrew-cask fetch --unshallow)",
+      "Bash(brew untap:*)",
+      "Bash(brew install:*)",
+      "Bash(/usr/local/bin/python3.11:*)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(playwright install:*)",
+      "Bash(./venv/bin/python:*)",
+      "Bash(./venv/bin/pip:*)",
+      "Bash(./venv/bin/playwright install:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
